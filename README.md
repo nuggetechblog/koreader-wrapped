@@ -1,5 +1,7 @@
 # KOReader Wrapped
 
+**English** | [繁體中文](README.zh-TW.md)
+
 A **100% offline, single-file** Spotify Wrapped–style reading recap generator for [KOReader](https://koreader.rocks/).
 
 Drop in one or more `statistics.sqlite3` files from your e-readers, phones, or tablets to explore your reading year (or month), export shareable PNG cards, and merge multi-device reading histories back into a single KOReader-compatible database.
@@ -54,4 +56,4 @@ KOReader's `statistics.sqlite3` stores the **count** of highlights per book (`bo
 
 ## License
 
-MIT — feel free to fork, customize, and share!
+MIT — feel free to fork, customize, and share! Please keep the copyright notice and credit this repository if you build on it.
