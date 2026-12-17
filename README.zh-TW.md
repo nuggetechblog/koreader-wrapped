@@ -2,6 +2,8 @@
 
 [English](README.md) | **繁體中文**
 
+免責聲明：本工具完全由 Gemini 開發，使用者僅負責提供方向與指導。
+
 一個 **100% 離線、單一 HTML 檔案**的 [KOReader](https://koreader.rocks/) 閱讀回顧產生器，靈感來自 Spotify Wrapped。
 
 只要拖入一個或多個來自電子書閱讀器、手機或平板的 `statistics.sqlite3` 檔案，就能查看你的年度／月份閱讀回顧、匯出可分享的 PNG 卡片，還能把多台裝置的閱讀紀錄合併回一份 KOReader 可直接使用的資料庫。
@@ -45,7 +47,7 @@
 ## 使用方式
 
 ### 方式一：透過瀏覽器直接開啟（GitHub Pages）
-前往本專案的 GitHub Pages 網址，拖入你的 `statistics.sqlite3` 檔案即可使用。所有運算都在你的瀏覽器分頁內完成。
+前往本專案的 [GitHub Pages 網址](https://nuggetechblog.github.io/koreader-wrapped/)，拖入你的 `statistics.sqlite3` 檔案即可使用。所有運算都在你的瀏覽器分頁內完成。
 
 ### 方式二：100% 離線使用
 下載本專案的 `index.html`，直接用 Chrome、Safari 或 Firefox 開啟——不論電腦或手機，就算開飛航模式也能正常使用。
