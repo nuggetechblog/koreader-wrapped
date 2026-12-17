@@ -2,6 +2,8 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
+Disclaimer: This tool was developed entirely by Gemini. The user is solely responsible for providing direction and guidance.
+
 A **100% offline, single-file** Spotify Wrapped–style reading recap generator for [KOReader](https://koreader.rocks/).
 
 Drop in one or more `statistics.sqlite3` files from your e-readers, phones, or tablets to explore your reading year (or month), export shareable PNG cards, and merge multi-device reading histories back into a single KOReader-compatible database.
@@ -45,7 +47,7 @@ Drop in one or more `statistics.sqlite3` files from your e-readers, phones, or t
 ## How to Use
 
 ### Option 1: Open in Your Browser (GitHub Pages)
-Visit the live GitHub Pages URL for this repository and drop in your `statistics.sqlite3` file. Everything runs locally inside your browser tab.
+Visit the [live GitHub Pages URL](https://nuggetechblog.github.io/koreader-wrapped/) for this repository and drop in your `statistics.sqlite3` file. Everything runs locally inside your browser tab.
 
 ### Option 2: Run 100% Offline
 Download `index.html` from this repository and open it directly in Chrome, Safari, or Firefox—on desktop or mobile, even in airplane mode.
