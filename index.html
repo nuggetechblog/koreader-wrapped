@@ -2435,7 +2435,7 @@
     // EVENT LISTENERS
     // =========================================================================
     browseFileBtn.addEventListener('click', (e) => { e.stopPropagation(); fileInput.click(); });
-    dropzone.addEventListener('click', () => fileInput.click());
+    dropzone.addEventListener('click', (e) => { if (e.target.closest('button, input')) return; fileInput.click(); });
     fileInput.addEventListener('change', (e) => { if (e.target.files.length > 0) handleFilesUpload(e.target.files, false); fileInput.value = ''; });
     mergeFileInput.addEventListener('change', (e) => { if (e.target.files.length > 0) handleFilesUpload(e.target.files, true); mergeFileInput.value = ''; });
     dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dropzone-active'); });
@@ -2445,7 +2445,7 @@
       if (e.dataTransfer.files.length > 0) handleFilesUpload(e.dataTransfer.files, false);
     });
 
-    demoBtn.addEventListener('click', generateDemoData);
+    demoBtn.addEventListener('click', (e) => { e.stopPropagation(); generateDemoData(); });
     addDeviceBtn.addEventListener('click', () => mergeFileInput.click());
     exportSqliteBtn.addEventListener('click', exportMergedSqlite);
     resetFilesBtn.addEventListener('click', () => fileInput.click());
