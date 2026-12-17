@@ -52,10 +52,6 @@ Visit the [live GitHub Pages URL](https://nuggetechblog.github.io/koreader-wrapp
 ### Option 2: Run 100% Offline
 Download `index.html` from this repository and open it directly in Chrome, Safari, or Firefox—on desktop or mobile, even in airplane mode.
 
-## Notes on Highlight Text
-
-KOReader's `statistics.sqlite3` stores the **count** of highlights per book (`book.highlights`, lifetime total per book), not the actual highlighted passages or their timestamps. That's why Slide 3 ranks your most highlighted books by count without displaying random quote text.
-
 ## License
 
 MIT — feel free to fork, customize, and share! Please keep the copyright notice and credit this repository if you build on it.
